@@ -1,0 +1,265 @@
+================================================================================
+NEXUSTECH SOLUTIONS - COMPREHENSIVE ORGANIZATIONAL AND OPERATIONAL DIRECTORY
+================================================================================
+
+[OFFICE OVERVIEW]
+NexusTech Solutions is a mid-sized IT consulting, custom software development, and cloud services company.
+The corporate headquarters is located at 452 Innovation Way, Suite 700, Tech District, Austin, Texas 78701.
+The office operates on a hybrid schedule, with core collaboration hours from 10:00 AM to 4:00 PM CST.
+Main Contact Phone Number: +1-512-555-0190
+General Inquiry Email: info@nexustechsolutions.com
+IT Support Internal Extension: Ext. 4404
+HR Support Internal Extension: Ext. 2210
+
+[OFFICE DEPARTMENTS AND CORE SERVICES]
+1. Custom Software Development: Full-stack development including web, mobile, and enterprise applications.
+2. Cloud Infrastructure & DevOps: Cloud migration, AWS/Azure management, CI/CD pipelines, and infrastructure as code.
+3. Cybersecurity & Compliance: Network security, penetration testing, threat monitoring, and compliance audits (SOC2, GDPR, HIPAA).
+4. Data Analytics & AI: Data warehousing, business intelligence dashboarding, machine learning model deployment.
+5. IT Support & Managed Services: 24/7 helpdesk support, hardware procurement, and network infrastructure maintenance.
+
+[OFFICE PHYSICAL LAYOUT]
+- Floor 7, Wing A: Executive Suites, Boardroom Alpha, Human Resources, and Finance.
+- Floor 7, Wing B: Software Engineering Hub, QA Testing Lab, and Scrum Rooms 1 through 4.
+- Floor 7, Wing C: Cloud & DevOps CommandCenter, Network Operations Center (NOC), and IT Support Helpdesk.
+- Floor 7, Central Area: The Cafeteria ("The Breakpoint"), Main Reception, and Quiet Focus Pods.
+
+[OFFICE CORE POLICIES]
+- Hybrid Work: Employees must work from the office at least 3 days a week, typically Tuesday through Thursday.
+- Expense Reports: All travel and business expenses must be submitted through the Expensify portal by the 25th of each month.
+- Security Badges: Badges must be worn visibly at all times. Guests must be signed in at Wing A reception.
+- Password Policy: Mandatory password rotation every 90 days, minimum 14 characters, incorporating multi-factor authentication (MFA).
+
+================================================================================
+ROSTER AND STAFF DIRECTORY
+================================================================================
+
+--- EXECUTIVE LEADERSHIP ---
+
+1. Name: Sarah Jenkins
+   Role: Chief Executive Officer (CEO)
+   Department: Executive Leadership
+   Email: s.jenkins@nexustechsolutions.com
+   Extension: Ext. 101
+   Responsibilities: Oversees company strategy, high-level client relations, investor communication, and long-term organizational growth.
+   Primary Tools: Microsoft Teams, Salesforce, PowerBI.
+   Bio: Over 20 years of experience leading tech firms. Joined NexusTech in 2021 and drove a 40% growth in revenue.
+
+2. Name: Marcus Vance
+   Role: Chief Technology Officer (CTO)
+   Department: Technology & Innovation
+   Email: m.vance@nexustechsolutions.com
+   Extension: Ext. 102
+   Responsibilities: Guides technical vision, architecture standards, R&D investments, and choice of standard enterprise tech stacks.
+   Primary Tools: GitHub Enterprise, AWS Console, Jira Enterprise, Lucidchart.
+   Bio: Former principal software architect at Google, cryptography enthusiast, and champion of cloud-native development architectures.
+
+3. Name: Elena Rostova
+   Role: Chief Operating Officer (COO)
+   Department: Operations
+   Email: e.rostova@nexustechsolutions.com
+   Extension: Ext. 103
+   Responsibilities: Manages day-to-day operations, project delivery tracking, resource management, and inter-departmental synergy.
+   Primary Tools: Asana, Smartsheet, Slack, Tableau.
+   Bio: Operations specialist with an MBA from Stanford; specializes in scaling Agile methodologies across geographically diverse development teams.
+
+--- SOFTWARE ENGINEERING DEPARTMENT ---
+
+4. Name: David Kim
+   Role: Engineering Manager / Lead Architect
+   Department: Software Engineering
+   Email: d.kim@nexustechsolutions.com
+   Extension: Ext. 301
+   Responsibilities: Manages the engineering roster, conducts code reviews, architectural planning, and coordinates sprint releases.
+   Primary Tools: GitHub, Docker, Jira, Confluence, IntelliJ IDEA.
+   Current Project: Project 'Aegis' - Enterprise ERP modernization for a major healthcare logistics client.
+
+5. Name: Priya Sharma
+   Role: Senior Full-Stack Engineer
+   Department: Software Engineering
+   Email: p.sharma@nexustechsolutions.com
+   Extension: Ext. 302
+   Responsibilities: Frontend and backend development, database schema design, and mentoring junior developer profiles.
+   Primary Tools: React.js, Node.js, PostgreSQL, TypeScript, Next.js.
+   Current Project: Project 'Aegis' - API integration framework and React frontend dashboard implementation.
+
+6. Name: Carlos Mendez
+   Role: Backend Developer
+   Department: Software Engineering
+   Email: c.mendez@nexustechsolutions.com
+   Extension: Ext. 303
+   Responsibilities: Database design, server-side business logic API construction, and microservices optimization.
+   Primary Tools: Python, Django, FastAPI, PostgreSQL, Redis, GraphQL.
+   Current Project: Project 'Quantum' - FinTech backend ledger processing engine with high concurrency.
+
+7. Name: Chloe Fontaine
+   Role: Frontend UI/UX Developer
+   Department: Software Engineering
+   Email: c.fontaine@nexustechsolutions.com
+   Extension: Ext. 304
+   Responsibilities: Creating responsive user interfaces, translating Figma design specs into interactive code components, accessibility compliance.
+   Primary Tools: HTML5, CSS3, JavaScript, TailwindCSS, Vue.js, Figma.
+   Current Project: Project 'Quantum' - Customer-facing portfolio web portal styling and components.
+
+8. Name: Jordan Brooks
+   Role: Junior Software Developer
+   Department: Software Engineering
+   Email: j.brooks@nexustechsolutions.com
+   Extension: Ext. 305
+   Responsibilities: Writing unit tests, fixing bug tickets, developing minor features, and documenting active code bases.
+   Primary Tools: JavaScript, Express.js, MongoDB, Git, VS Code.
+   Current Project: Project 'Aegis' - Legacy data migration scripting and formatting validations.
+
+--- CLOUD & DEVOPS DEPARTMENT ---
+
+9. Name: Alistair Vance
+   Role: Lead DevOps Engineer
+   Department: Cloud Infrastructure
+   Email: a.vance@nexustechsolutions.com
+   Extension: Ext. 401
+   Responsibilities: Managing cloud infrastructure deployments, automation pipelines, cost management, and disaster recovery testing.
+   Primary Tools: AWS, Terraform, Kubernetes (EKS), Jenkins, Ansible.
+   Current Project: Infrastructure migration from on-premise servers to AWS Cloud infrastructure for Apex Retail.
+
+10. Name: Samantha Grey
+    Role: Site Reliability Engineer (SRE)
+    Department: Cloud Infrastructure
+    Email: s.grey@nexustechsolutions.com
+    Extension: Ext. 402
+    Responsibilities: Monitoring system uptime, incident response orchestration, application logs management, high-availability setups.
+    Primary Tools: Prometheus, Grafana, Datadog, ELK Stack, PagerDuty.
+    Current Project: Implementing real-time log alerts and distributed tracing for all active internal production microservices.
+
+--- CYBERSECURITY & COMPLIANCE ---
+
+11. Name: Robert Chen
+    Role: Chief Information Security Officer (CISO)
+    Department: Cybersecurity
+    Email: r.chen@nexustechsolutions.com
+    Extension: Ext. 501
+    Responsibilities: Corporate cybersecurity posture, policy enforcement, regular penetration testing, SOC2 audit preparation.
+    Primary Tools: Kali Linux, Wireshark, Splunk, Nessus, CrowdStrike.
+    Current Project: Annual SOC2 Type II compliance audit preparation and office infrastructure penetration testing.
+
+12. Name: Fatima Al-Sayed
+    Role: Compliance & Risk Analyst
+    Department: Cybersecurity
+    Email: f.alsayed@nexustechsolutions.com
+    Extension: Ext. 502
+    Responsibilities: Ensuring regulatory alignment with GDPR, HIPAA, and corporate governance documentation review.
+    Primary Tools: OneTrust, Microsoft Excel, Archer, Jira Compliance.
+    Current Project: Mapping company-wide third-party vendor access rights to fulfill stricter compliance criteria.
+
+--- DATA ANALYTICS & AI ---
+
+13. Name: Dr. Aris Thorne
+    Role: Principal Data Scientist
+    Department: Data Analytics & AI
+    Email: a.thorne@nexustechsolutions.com
+    Extension: Ext. 601
+    Responsibilities: Designing machine learning models, predictive analytics, large language model configurations, and deep data analysis.
+    Primary Tools: Python, PyTorch, Scikit-learn, Jupyter Notebooks, Snowflake, SQL.
+    Current Project: Project 'Insight' - Predictive supply chain logistics system powered by artificial intelligence.
+
+14. Name: Lily Zhao
+    Role: Data Engineer
+    Department: Data Analytics & AI
+    Email: l.zhao@nexustechsolutions.com
+    Extension: Ext. 602
+    Responsibilities: Establishing and monitoring ETL pipelines, handling large scale databases, data clearing and structure definition.
+    Primary Tools: Apache Spark, Airflow, dbt, Snowflake, Google BigQuery.
+    Current Project: Project 'Insight' - Constructing a stable and real-time streaming ETL ingest from multiple third-party logistics APIs.
+
+--- IT SUPPORT & HELP DESK ---
+
+15. Name: Thomas Wright
+    Role: IT Support Helpdesk Manager
+    Department: IT Support
+    Email: t.wright@nexustechsolutions.com
+    Extension: Ext. 4404
+    Responsibilities: Managing employee provisioning, onboarding laptop configurations, office Wi-Fi setups, access cards, and internal tickets.
+    Primary Tools: Jira Service Desk, Active Directory, Jamf, Microsoft Intune.
+    Current Project: Upgrading all corporate engineering laptops to corporate high-performance specifications.
+
+16. Name: Maya Lin
+    Role: IT Support Specialist
+    Department: IT Support
+    Email: m.lin@nexustechsolutions.com
+    Extension: Ext. 4405
+    Responsibilities: Resolving hardware/software technical issues, meeting room AV support, local office server routine checks.
+    Primary Tools: Zendesk, TeamViewer, Slack Enterprise, macOS/Windows Administration tools.
+    Current Project: Deploying a modernized corporate smart conferencing hardware set in Wing B Scrum Rooms.
+
+--- PRODUCT & QUALITY ASSURANCE ---
+
+17. Name: Emily Watson
+    Role: Senior Product Manager
+    Department: Product Management
+    Email: e.watson@nexustechsolutions.com
+    Extension: Ext. 201
+    Responsibilities: Product roadmapping, stakeholder management, requirement gathering, backlog grooming, and product feature sign-offs.
+    Primary Tools: Productboard, Jira, Confluence, Miro, Figma.
+    Current Project: Managing product strategy and milestone definitions for Project 'Quantum'.
+
+18. Name: Oliver Harrison
+    Role: Lead Quality Assurance Engineer
+    Department: Quality Assurance
+    Email: o.harrison@nexustechsolutions.com
+    Extension: Ext. 202
+    Responsibilities: Writing automated test suites, end-to-end user path validations, load testing, and manual exploratory testing.
+    Primary Tools: Selenium, Cypress, Postman, JMeter, GitHub Actions.
+    Current Project: Implementing a automated multi-browser verification framework for Project 'Quantum' features.
+
+--- OPERATIONS, HUMAN RESOURCES & FINANCE ---
+
+19. Name: Rebecca Sterling
+    Role: HR & Talent Acquisition Director
+    Department: Human Resources
+    Email: r.sterling@nexustechsolutions.com
+    Extension: Ext. 2210
+    Responsibilities: Talent scouting, hiring pipelines, payroll coordination, conflict resolution, performance review management, and employee health plans.
+    Primary Tools: BambooHR, LinkedIn Recruiter, Greenhouse, ADP.
+    Current Project: Managing the Summer 2026 Engineering Internship onboarding cohort.
+
+20. Name: Simon Vance
+    Role: Financial Controller
+    Department: Finance
+    Email: s.vance@nexustechsolutions.com
+    Extension: Ext. 2211
+    Responsibilities: Corporate budgeting, account audits, processing accounts payable/receivable, managing cloud bill accounting.
+    Primary Tools: QuickBooks Enterprise, NetSuite, Microsoft Excel, Expensify.
+    Current Project: Reviewing cloud infrastructure spending margins with the Lead DevOps engineer for budget optimizations.
+
+================================================================================
+ACTIVE OFFICE PROJECTS SUMMARY
+================================================================================
+
+- Project Aegis: Comprehensive ERP overhaul for healthcare logistics. Replaces a 15-year old legacy system with an API-driven modern architecture. Lead Architect: David Kim. Team members: Priya Sharma, Jordan Brooks. Due Date: December 2026.
+- Project Quantum: A modern high-concurrency FinTech ledger software application built to manage multi-currency trade entries simultaneously. Managed by Emily Watson. Technical execution by Carlos Mendez and Chloe Fontaine. QA verified by Oliver Harrison.
+- Project Insight: AI-driven predictive supply-chain analysis software. Collects data points via real-time automated ETL streams to predict delivery anomalies. Built by Dr. Aris Thorne and Lily Zhao.
+
+================================================================================
+FREQUENTLY ASKED INTERNAL CHATBOT QUESTIONS (FAQ DATA)
+================================================================================
+
+Q: How do I request a new corporate laptop or testing device?
+A: Contact Thomas Wright or submit a hardware request ticket on the Jira Service Desk portal (Ext. 4404).
+
+Q: What is the procedure if a critical production environment goes down over a weekend?
+A: Contact Samantha Grey (SRE) or page the on-call engineer using the automated PagerDuty alert system.
+
+Q: Who should be notified for vendor expense report approvals?
+A: Submit the line item through Expensify, and it will automatically route to Simon Vance in the Finance department.
+
+Q: What steps must be completed prior to code deployment to the staging environment?
+A: Code must pass automated unit testing in GitHub Actions, receive code approval from David Kim or a Senior Engineer, and pass an automated security vulnerability scan.
+
+Q: How do I arrange client meeting catering or book Boardroom Alpha?
+A: Reserve the slot on Google Calendar and coordinate office layout logistics or lunch catering with Wing A reception.
+
+Q: Where can I review the current compliance standards required for healthcare projects?
+A: Contact Fatima Al-Sayed for corporate documentation detailing HIPAA and compliance criteria guidelines.
+
+================================================================================
+END OF KNOWLEDGE BASE FILE
+================================================================================
